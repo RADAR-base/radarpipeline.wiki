@@ -1,6 +1,4 @@
-# Installation
-
-## How to run
+# How to run
 
 **Note**: If you are using Windows, please install Spark and set environment variables as mentioned [here](https://sparkbyexamples.com/spark/apache-spark-installation-on-windows/) before going through the installation below. Specifically, you'll need to have the environment variables set, as given [here](https://spark.apache.org/docs/1.6.0/configuration.html#environment-variables).
 
@@ -64,7 +62,7 @@
 
 -   The pipeline would do a mock run and ingest the data in the `mock-data` directory.
 
-## A note on submodules
+# A note on submodules
 
 The project uses git submodules to fetch additional resources such as the mock data. While cloning the repo for the first time, they are downloaded with the repo, if the `--recurse-submodules` flag is provided to the `git clone` command.
 
@@ -74,7 +72,7 @@ If the submodule needs to be updated again, run the following command in the pro
 $ git submodule update --init --recursive
 ```
 
-## For contributors
+# For contributors
 
 This project uses [_pre-commit_](https://pre-commit.com/) to run [_isort_](https://pycqa.github.io/isort/), [_flake8_](https://flake8.pycqa.org/en/latest/), and [_black_](https://black.readthedocs.io/en/stable/) on the codebase before each commit.
 
