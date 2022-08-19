@@ -1,6 +1,6 @@
-# How to run
+# Installation Instructions
 
-**Note**: If you are using Windows, please install Spark and set environment variables as mentioned [here](https://sparkbyexamples.com/spark/apache-spark-installation-on-windows/) before going through the installation below. Specifically, you'll need to have the environment variables set, as given [here](https://spark.apache.org/docs/1.6.0/configuration.html#environment-variables).
+**Note**: If you are using Windows, please install Spark and set environment variables as mentioned [here](https://sparkbyexamples.com/spark/apache-spark-installation-on-windows/) before going through the installation below. Specifically, you'll need to set the environment variables as given [here](https://spark.apache.org/docs/1.6.0/configuration.html#environment-variables).
 
 -   Clone the repository (with all the submodules):
 
@@ -20,7 +20,7 @@
     $ git checkout dev
     ```
 
--   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it.
+-   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it. The instructions have `virtualenv` but feel free to use any python virtual environment manager of your choice.
 
     -   Install the virtualenv package:
 
@@ -54,13 +54,13 @@
     $ pip install -r requirements.txt
     ```
 
--   Run the following command in the project root directory to run the pipeline:
+-   To verify the installations, run the following command in the project root directory to run the pipeline:
 
     ```bash
     $ python .
     ```
 
--   The pipeline would do a mock run and ingest the data in the `mock-data` directory.
+-   The pipeline would do a mock run and ingest the data in the `mock-data` directory. You can see some outputs in the CLI and if the project is installed correctly, the mock pipeline would run without errors.
 
 # A note on submodules
 
