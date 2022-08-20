@@ -1,6 +1,7 @@
 ## Installation Instructions
 
-**Note**: If you are using Windows, please install Spark and set environment variables as mentioned [here](https://sparkbyexamples.com/spark/apache-spark-installation-on-windows/) before going through the installation below. Specifically, you'll need to set the environment variables as given [here](https://spark.apache.org/docs/1.6.0/configuration.html#environment-variables).
+> **Note**
+> If you are using Windows, please install Spark and set environment variables as mentioned [here](https://sparkbyexamples.com/spark/apache-spark-installation-on-windows/) before going through the installation below. You'll need to set the environment variables given [here](https://spark.apache.org/docs/1.6.0/configuration.html#environment-variables).
 
 -   Clone the repository (with all the submodules):
 
@@ -20,7 +21,7 @@
     $ git checkout dev
     ```
 
--   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it. The instructions have `virtualenv` but feel free to use any python virtual environment manager of your choice.
+-   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it. The instructions here use `virtualenv` but feel free to use any python virtual environment manager of your choice.
 
     -   Install the virtualenv package:
 
@@ -51,7 +52,7 @@
 -   Install the dependencies:
 
     ```bash
-    $ pip install -r requirements.txt
+    $ python -m pip install -r requirements.txt
     ```
 
 -   To verify the installations, run the following command in the project root directory to run the pipeline:
@@ -60,15 +61,13 @@
     $ python .
     ```
 
----
-
 -   The pipeline would do a mock run and ingest the data in the `mock-data` directory. You can see some outputs in the CLI and if the project is installed correctly, the mock pipeline would run without errors.
 
-## A note on git submodules
+## git submodules
 
 The project uses git submodules to fetch additional resources such as the mock data. While cloning the repo for the first time, they are downloaded with the repo, if the `--recurse-submodules` flag is provided to the `git clone` command.
 
-If the submodule needs to be updated again, run the following command in the project root directory:
+If the submodule needs to be updated, run the following command in the project root directory:
 
 ```bash
 $ git submodule update --init --recursive

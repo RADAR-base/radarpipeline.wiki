@@ -1,6 +1,7 @@
 # RADAR Pipeline
 
 -   [Home](https://github.com/RADAR-base/radar-pipeline/wiki)
--   [Installation](https://github.com/RADAR-base/radar-pipeline/wiki/Installation)
--   [Development Guide](https://github.com/RADAR-base/radar-pipeline/wiki/Development-Guide)
+-   [Installation](https://github.com/RADAR-base/radar-pipeline/wiki/Installation#installation-instructions)
+-   [Contributor Guide](https://github.com/RADAR-base/radar-pipeline/wiki/Contributor-Guide)
 -   [Mock Pipeline](https://github.com/RADAR-base/radar-pipeline/wiki/Mock-Pipeline)
+-   [Configuration](https://github.com/RADAR-base/radar-pipeline/wiki/Configuration)
