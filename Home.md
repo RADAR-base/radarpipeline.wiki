@@ -17,7 +17,58 @@ See [Installation Instructions](https://github.com/RADAR-base/radar-pipeline/wik
 
 ## Implementation Details
 
-TBA
+The functioning of the pipeline can be divided into two modules:
+
+-   I/O Processing - Ingesting and Exporting data
+-   Feature Processing - Processing, Analyzing and Visualizing data
+
+The flowchart below illustrates these two modules, as well as how data flows in the pipeline.
+
+```mermaid
+%%{init: {'theme': 'default'}}%%
+flowchart TB
+    start((Start Here)) --> yaml([YAML Configuration])
+    yaml --> project[Project]
+
+    project --> io[/I/O Module/]
+    linkStyle 2 stroke:orange;
+    project --> featureGroup[Feature Group]
+    linkStyle 3 stroke:cyan;
+    inputData --> project
+    linkStyle 4 stroke:orange;
+    project --> outputData{Output Data}
+    linkStyle 5 stroke:magenta;
+
+    subgraph I/O Processing
+    direction LR
+        schema([Data Schema]) --> io
+        linkStyle 6 stroke:orange;
+        io --> inputDataSource[(Input Data\nSource)]
+        linkStyle 7 stroke:orange;
+        inputDataSource --> inputData{Input Data}
+        linkStyle 8 stroke:orange;
+        outputData --> io
+        linkStyle 9 stroke:magenta;
+        io --> outputDataSource[(Output Data\nSource)]
+        linkStyle 10 stroke:magenta;
+    end
+
+    subgraph Feature Processing
+        direction TB
+        featureGroup --> feature[Feature]
+        linkStyle 11 stroke:cyan;
+        feature --> featureData{Feature Data}
+        linkStyle 12 stroke:cyan;
+    end
+    featureData --> project
+    linkStyle 13 stroke:cyan;
+
+    outputDataSource --> over((End Here))
+```
+
+The pipeline is implemented in Python and makes the use of Spark through [pySpark](https://spark.apache.org/docs/latest/api/python/) to store the data as a Spark DataFrame when the pipeline is running.
+
+We chose to use Spark as the the data store of the pipeline because of its scalability, support for parallel processing, stability and compatibility with a wide variety of data formats.
 
 ## Contributor Guide
 
