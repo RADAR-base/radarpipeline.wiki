@@ -1,6 +1,7 @@
 ## Installation Instructions
 
 > **Note**
+>
 > If you are using Windows, please install Spark and set environment variables as mentioned [here](https://sparkbyexamples.com/spark/apache-spark-installation-on-windows/) before going through the installation below. You'll need to set the environment variables given [here](https://spark.apache.org/docs/1.6.0/configuration.html#environment-variables).
 
 -   Clone the repository (with all the submodules):
