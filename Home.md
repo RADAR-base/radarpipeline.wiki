@@ -1,4 +1,4 @@
-RADAR Pipeline is an open-source package to help researchers and users working with RADAR data to ingest, analyze, visualize, and export their data, all from a single place. The package is designed to be flexible and extensible. The pipeline aims to:
+RADAR Pipeline is an open-source python package to help researchers and users working with RADAR data to ingest, analyze, visualize, and export their data, all from a single place. The package is designed to be flexible and extensible. The pipeline aims to:
 
 -   Allow researchers to create and publish their own custom pipelines to analyze and visualize their data in a reproducible and extensible way.
 -   Allow users to consume and run published pipelines and run their own analysis on their data.
