@@ -7,13 +7,13 @@
 -   Clone the repository (with all the submodules):
 
     ```bash
-    $ git clone --recurse-submodules https://github.com/RADAR-base/radar-pipeline.git
+    $ git clone --recurse-submodules https://github.com/RADAR-base/radarpipeline.git
     ```
 
--   Change the directory to `radar-pipeline`:
+-   Change the directory to `radarpipeline`:
 
     ```bash
-    $ cd radar-pipeline
+    $ cd radarpipeline
     ```
 
 -   Checkout the development branch:
@@ -56,13 +56,19 @@
     $ python -m pip install -r requirements.txt
     ```
 
+-   Install the module as a python package by running the command
+
+    ```bash
+    $ python -m pip install -e .
+    ```
+
 -   To verify the installations, run the following command in the project root directory to run the pipeline:
 
     ```bash
     $ python .
     ```
 
--   The pipeline would do a mock run and ingest the data in the `mock-data` directory. You can see some outputs in the CLI and if the project is installed correctly, the mock pipeline would run without errors.
+-   The pipeline would do a mock run and ingest the data in the `mock-data` directory. You can see some outputs in the CLI and if the project is installed correctly, the mock pipeline would run without errors and save the data to the `output` directory.
 
 ## git submodules
 
