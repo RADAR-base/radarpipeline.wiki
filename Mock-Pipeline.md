@@ -2,7 +2,7 @@ The mock pipeline can be run by specifying the mock configurations in the `confi
 
 ## Mock Data
 
-The Mock pipeline downloads the data from the [mock-data](https://github.com/RADAR-base-Analytics/mock-data) repository and saves it as a submodule. This repository contains some sample RADAR data for illustrating the pipeline run.
+The Mock pipeline downloads the data from the [mockdata](https://github.com/RADAR-base-Analytics/mockdata) repository and saves it as a submodule. This repository contains some sample RADAR data for illustrating the pipeline run.
 
 The data is stored as `.csv.gz.` format, which the I/O module reads and convert into a Spark DataFrame for further processing.
 
