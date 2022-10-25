@@ -2,7 +2,7 @@ RADAR Pipeline is an open-source python package to help researchers and users wo
 
 -   Allow researchers to create and publish their own custom pipelines to analyze and visualize their data in a reproducible and extensible way.
 -   Allow users to consume and run published pipelines and run their own analysis on their data.
--   Finalised pipelines should be published where possible into the **RADAR-base Analytics** GitHub Organisation see https://github.com/RADAR-base-Analytics and you may provide a CITATIONS.cff file so the repository can be found reused and cited by the community.
+-   Finalised pipelines should be published where possible into the **RADAR-base Analytics Catalogue** GitHub Organisation see https://github.com/RADAR-base-Analytics and you may provide a CITATIONS.cff file so the repository can be found reused and cited by the community.
 
 ## Getting Started
 
