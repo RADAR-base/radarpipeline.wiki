@@ -2,10 +2,11 @@ RADAR Pipeline is an open-source python package to help researchers and users wo
 
 -   Allow researchers to create and publish their own custom pipelines to analyze and visualize their data in a reproducible and extensible way.
 -   Allow users to consume and run published pipelines and run their own analysis on their data.
+-   Finalised pipelines should be published where possible into the *RADAR-base Analytics* org https://github.com/RADAR-base-Analytics and you may provide a CITATIONS.cff file so the repository can be found reused and cited by the community.
 
 ## Getting Started
 
-The pipeline is still in development phase. If you are interested in contributing, please refer the [contributor guide](#contributor-guide) below.
+The pipeline is still in the development phase. If you are interested in contributing, please refer to the [contributor guide](#contributor-guide) below.
 
 The best way to start with the pipeline would be to [install it](https://github.com/RADAR-base/radar-pipeline/wiki/Installation#installation-instructions) and do a [Mock Pipeline](https://github.com/RADAR-base/radar-pipeline/wiki/Mock-Pipeline) run. This would give you an idea of the different parts of the pipeline and what a typical run of the pipeline looks like to the user. We are working on publishing more exemplar pipelines to help researchers with a variety of configurations get started with the project and integrate it to publish their own pipelines faster.
 
@@ -66,9 +67,9 @@ flowchart TB
     outputDataSource --> over((End Here))
 ```
 
-The pipeline is implemented in Python and makes the use of Spark through [pySpark](https://spark.apache.org/docs/latest/api/python/) to store the data as a Spark DataFrame when the pipeline is running.
+The pipeline is implemented in Python and makes use of Spark through [pySpark](https://spark.apache.org/docs/latest/api/python/) to store the data as a Spark DataFrame when the pipeline is running.
 
-We chose to use Spark as the the data store of the pipeline because of its scalability, support for parallel processing, stability and compatibility with a wide variety of data formats.
+We chose to use Spark as the data store of the pipeline because of its scalability, support for parallel processing, stability and compatibility with a wide variety of data formats.
 
 ## Contributor Guide
 
