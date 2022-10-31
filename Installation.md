@@ -33,7 +33,7 @@
     -   Create a python virtual environment:
 
         ```bash
-        $ python -m venv env
+        $ python -m virtualenv env
         ```
 
     -   Activate the virtual environment:
