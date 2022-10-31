@@ -22,7 +22,7 @@
     $ git checkout dev
     ```
 
--   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it. The instructions here use `virtualenv` but feel free to use any python virtual environment manager of your choice.
+-   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it. The instructions here use `virtualenv` but feel free to use any python virtual environment manager of your choice (e.g. https://docs.python.org/3/library/venv.html).
 
     -   Install the virtualenv package:
 
