@@ -6,7 +6,7 @@ The different components of the config file are **project**, **input_data**, **c
 
 ## project
 
-Project contains metadata for the pipeline such as name and description of the pipeline.
+Project contains metadata for the pipeline such as the name and description of the pipeline.
 
 * **project_name** - Name of the project. Must be a single string without any spaces.
 * **description** - Description of the pipeline.
@@ -18,7 +18,7 @@ Project contains metadata for the pipeline such as name and description of the p
 
 * **local_directory** -  When `data_location` is `local`, the path to the local data directory needs to be provided here. If the `data_location` is `mock`, then the `mockdata/mockdata` should be provided here. Otherwise
 
-* **data_format** - Data format if the input files. We currently support `csv` and `csv.gz`. We are working on adding addition data formats as well.
+* **data_format** - Data format if the input files. We currently support `csv` and `csv.gz`. We are working on adding additional data formats in the near future.
 
 ## configurations
 
@@ -26,13 +26,13 @@ Project contains metadata for the pipeline such as name and description of the p
 
 ## features
 
-A Feature is a variable that is implemented by the researchers and can be rerun by user. A feature takes in an input, preprocesses it, does the computation, post-processes it, and finally returns the output.
+A Feature is a variable that is implemented by the researchers and can be rerun by the user. A feature takes in an input, preprocesses it, does the computation, post-processes it, and finally returns the output.
 
-Each pipeline contains a collection of features all of which can be computed simultaneously. Those collections are named as `features_groups`
+Each pipeline should contain a collection of one or more features, all of which will be computed simultaneously. The collection of features are termed a `features_group` see [step-3-setup-the-repository](https://github.com/RADAR-base/radarpipeline/wiki/Setup#step-3-setup-the-repository)
 
-* **location** - Location of the feature directory. it can be a github repository or a local directory.
+* **location** - Location of the feature directory. This can be a GitHub repository or a local directory.
 
-* **branch** - If the feature directory is a github repository, you can specify the branch that you want to run. If there's no branch specified, it'll run the main branch.
+* **branch** - If the feature directory is a GitHub repository, you can specify the branch that you want to run. If there's no branch specified, it'll run the main branch.
 
 * **feature_groups** - Name of the feature groups that will be computed during the pipeline run.
 
@@ -42,7 +42,7 @@ Each pipeline contains a collection of features all of which can be computed sim
 
 * **local_directory** - Directory where the output data should be written
 
-* **data_format** - Format of the output data. It currently only supports `csv`.
+* **data_format** - Format of the output data. Currently only supports `csv` is supported.
 
 * **compress** - Boolean configuration to compress the data
 
