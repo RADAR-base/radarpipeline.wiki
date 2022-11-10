@@ -144,7 +144,7 @@ Now the feature pipeline is finished. The last step is to create a config file a
 
 ### Step 4. Create a config file
 
-Please follow the format of the config file for the feature pipeline written in [config.md]("./config.md)
+Please follow the format of the config file for the feature pipeline written in [config.md](https://github.com/RADAR-base/radarpipeline/blob/main/config.yaml) and the [config.yaml documentation](https://github.com/RADAR-base/radarpipeline/wiki/Configuration)
 
 The mock configuration file looks like this:
 
