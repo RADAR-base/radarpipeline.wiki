@@ -49,7 +49,6 @@ __Note__ :- You can create a python file with any other name or any number of py
     The `preprocess` function is supposed to run all the necessary preprocessing steps common in all the features. This is a generic preprocessing step run before the `calculate` step. `preprocess` should be used to do any generic preprocessing e.g. handling of missing data.
 
 4. Now define the feature class using `Feature` as the base class. In the mock data pipeline, we have defined two features `PhoneBatteryChargingDuration` and `StepCountPerDay`
-å
     ```py
     class PhoneBatteryChargingDuration(Feature):
         def __init__(self):
