@@ -187,4 +187,4 @@ The core list of topics is found here: https://github.com/RADAR-base/radarpipeli
 If new topics are required please add them as needed, you may raise an issue to notify the admins of new topics if required.
 
 # Create a Citable Pipeline
-[Creating Citable Piplines](https://github.com/RADAR-base/radarpipeline/wiki/Creating-Citable-Analytics-Pipelines)
+For information on how to get DOIs and make your pipelines citable see: [Creating Citable Pipelines](https://github.com/RADAR-base/radarpipeline/wiki/Creating-Citable-Analytics-Pipelines)
