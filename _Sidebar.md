@@ -6,3 +6,4 @@
 -   [Mock Pipeline](https://github.com/RADAR-base/radar-pipeline/wiki/Mock-Pipeline)
 -   [Configuration](https://github.com/RADAR-base/radar-pipeline/wiki/Configuration)
 -   [Setting up a new pipeline](https://github.com/RADAR-base/radar-pipeline/wiki/Setup)
+-   [Core Pipeline Topics](https://github.com/RADAR-base/radarpipeline/wiki/Pipeline-Core-Topics)
