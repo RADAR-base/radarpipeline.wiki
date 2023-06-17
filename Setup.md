@@ -178,3 +178,13 @@ output_data:
     data_format: csv
     compress: false
 ```
+
+
+# Add Topics to the Pipeline Repo
+To provide categories for the pipelines to help users find the appropriate pipelines, please provide some `topic` in the repo description.  
+The core list of topics is found here: https://github.com/RADAR-base/radarpipeline/wiki/Pipeline-Core-Topics 
+
+If new topics are required please add them as needed, you may raise an issue to notify the admins of new topics if required.
+
+# Citable Pipeline
+[Creating Citable Piplines](https://github.com/RADAR-base/radarpipeline/wiki/Creating-Citable-Analytics-Pipelines)
