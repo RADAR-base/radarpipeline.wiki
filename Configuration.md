@@ -59,7 +59,7 @@ Customizable spark configuration with default values. The spark config with defa
 spark.executor.instances: 4
 spark.executor.cores: 4
 spark.executor.memory: 10g
-spark.driver.memory: '15g
+spark.driver.memory: 15g
 spark.memory.offHeap.enabled: True
 spark.memory.offHeap.size: 20g
 spark.driver.maxResultSize: 0
@@ -123,7 +123,7 @@ spark_config:
     spark.executor.instances: 4
     spark.executor.cores: 4
     spark.executor.memory: 10g
-    spark.driver.memory: '15g
+    spark.driver.memory: 15g
     spark.memory.offHeap.enabled: True
     spark.memory.offHeap.size: 20g
     spark.driver.maxResultSize: 0
