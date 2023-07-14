@@ -19,7 +19,7 @@ Project contains metadata for the pipeline such as the name and description of t
 * **config** - For different data types, we use different config. 
     * *local* - For `local` data type, config only contains `source_path` which is the path to the local data file
     * *mock* - For `mock` data type, config contains `source_path` as `mockdata/mockdata`
-    * *wsftp* - For `sftp` data type, config needs `sftp_host` (location of the host), `sftp_source_path` (source path where the data is stored), `sftp_username` (Your sftp username), `sftp_password` (Your sftp password if applicable), `sftp_private_key` (Your sftp private key location) and `sftp_target_path` (Target path where sftp data should be stored). 
+    * *sftp* - For `sftp` data type, config needs `sftp_host` (location of the host), `sftp_source_path` (source path where the data is stored), `sftp_username` (sftp username), `sftp_password` (sftp password if applicable), `sftp_private_key` (sftp private key location) and `sftp_target_path` (Target path where sftp data should be stored). 
 
 * **data_format** - Data format if the input files. We currently support `csv` and `csv.gz`. We are working on adding additional data formats in the near future.
 
@@ -39,13 +39,16 @@ Each pipeline should contain a collection of one or more features, all of which 
 
 * **feature_groups** - Name of the feature groups that will be computed during the pipeline run.
 
+* **feature_names** - Name of the features from the corresponding feature groups that will be computed during the pipeline run.
+
 ## output_data
 
-* **output_location** - target output options `mock` | `local`
+* **output_location** - target output options `postgres` (Not implemented yet) | `local`
 
-* **local_directory** - Directory where the output data should be written
+* **config** - For different output locations, we use different config. 
+    * *local* - For `local` data type, config only contains `target_path` which is the path of the directory where data should be saved. 
 
-* **data_format** - Format of the output data. Currently only supports `csv` is supported.
+* **data_format** - Format of the output data. Currently, only supports `csv` is supported.
 
 * **compress** - Boolean configuration to compress the data
 
@@ -95,7 +98,7 @@ features:
 
 # 'input_data' defines how the data would be exported by the pipeline
 output:
-    output_location: local # can be local, postgres, sftp
+    output_location: local # can be local or postgres
     config:
         target_path: output/mockdata
     data_format: csv
