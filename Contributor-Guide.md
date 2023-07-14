@@ -33,4 +33,4 @@ For formatting, we use [black](https://black.readthedocs.io/en/stable/) formatte
 
 ## Testing
 
-TBA
+We use pytest for testing the module. GitHub Action has been installed to run tests on every PR. You must pass all the test for the PR to be merged. 
