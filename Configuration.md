@@ -120,11 +120,11 @@ output:
 
 # 'spark_config' customizes spark configuration
 spark_config:
-    spark.executor.instances:2
-    spark.executor.cores:4
-    spark.executor.memory:10g
-    spark.driver.memory:'15g
-    spark.memory.offHeap.enabled:True
-    spark.memory.offHeap.size:20g
-    spark.driver.maxResultSize:0
+    spark.executor.instances: 4
+    spark.executor.cores: 4
+    spark.executor.memory: 10g
+    spark.driver.memory: '15g
+    spark.memory.offHeap.enabled: True
+    spark.memory.offHeap.size: 20g
+    spark.driver.maxResultSize: 0
 ```
