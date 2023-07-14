@@ -56,13 +56,13 @@ Each pipeline should contain a collection of one or more features, all of which 
 
 Customizable spark configuration with default values. The spark config with default values will work fine most of the time but if any of the parameters needed to be changed, it can be changed from here. The parameters and their default values are as follows. 
 ```yaml
-spark.executor.instances:4
-spark.executor.cores:4
-spark.executor.memory:10g
-spark.driver.memory:'15g
-spark.memory.offHeap.enabled:True
-spark.memory.offHeap.size:20g
-spark.driver.maxResultSize:0
+spark.executor.instances: 4
+spark.executor.cores: 4
+spark.executor.memory: 10g
+spark.driver.memory: '15g
+spark.memory.offHeap.enabled: True
+spark.memory.offHeap.size: 20g
+spark.driver.maxResultSize: 0
 ```
 
 
