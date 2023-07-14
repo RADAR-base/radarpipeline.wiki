@@ -1,8 +1,8 @@
 # Configuration
 
-The `config.yaml` file is the configuration file that would be used to configure different pipelines. The configuration
+The `config.yaml` file is the configuration file that would be used to configure different pipelines. 
 
-The different components of the config file are **project**, **input_data**, **configurations**, **features** and **output_data**
+The different components of the config file are **project**, **input_data**, **configurations**, **features** **output_data** and **spark_config**
 
 ## project
 
@@ -14,9 +14,12 @@ Project contains metadata for the pipeline such as the name and description of t
 
 ## input_data
 
-* **data_location** -  Location of the input data. It can be `local` or `mock`. The `local` data location means the data is stored locally while the `mock` location means that the mock data have to be used.
+* **data_type** -  Type of input data. It can be `local`, `mock`, `sftp` or `s3`. The `local` data type means the data is stored locally, the `mock` type means that the mock data have to be used. `sftp` implies that the data is stored in the sftp server. `s3` (Have not been implemented yet) would mean that the data is stored in s3 container. 
 
-* **local_directory** -  When `data_location` is `local`, the path to the local data directory needs to be provided here. If the `data_location` is `mock`, then the `mockdata/mockdata` should be provided here. Otherwise
+* **config** - For different data types, we use different config. 
+    * *local* - For `local` data type, config only contains `source_path` which is the path to the local data file
+    * *mock* - For `mock` data type, config contains `source_path` as `mockdata/mockdata`
+    * *wsftp* - For `sftp` data type, config needs `sftp_host` (location of the host), `sftp_source_path` (source path where the data is stored), `sftp_username` (Your sftp username), `sftp_password` (Your sftp password if applicable), `sftp_private_key` (Your sftp private key location) and `sftp_target_path` (Target path where sftp data should be stored). 
 
 * **data_format** - Data format if the input files. We currently support `csv` and `csv.gz`. We are working on adding additional data formats in the near future.
 
@@ -57,10 +60,25 @@ project:
     version: mock_version
 
 # 'input_data' defines how the data would be ingested by the pipeline
-input_data:
-    data_location: mock # location of the data (local path or 'mock')
-    local_directory: mockdata/mockdata # path to data directory
-    data_format: csv # format of the data ('csv')
+input:
+    data_type: mock # couldbe mock, local, sftp, s3
+    config:
+        # In case of sftp, use the following format
+        # sftp_host:
+        # sftp_source_path:
+        # sftp_username:
+        # sftp_private_key:
+        # sftp_target_path:
+        # In case of s3, use the following format
+        #       aws_access_key_id:
+        #       aws_secret_access_key:
+        #       region_name:
+        #       s3_access_url:
+        #       bucket:
+        #       prefix:
+        # In case of local or Mock, use the following format
+        source_path: mockdata/mockdata
+    data_format: csv
 
 # configuration including target data structure
 configurations:
@@ -69,14 +87,22 @@ configurations:
 # 'features' define what features to use for data processing
 features:
     - location: 'https://github.com/RADAR-base-Analytics/mockfeatures'
+      branch: main
       feature_groups:
           - MockFeatureGroup
+      feature_names:
+        - all
 
 # 'input_data' defines how the data would be exported by the pipeline
-output_data:
-    output_location: local  # target output options `mock` | `local`)
-    local_directory: output/mockdata
+output:
+    output_location: local # can be local, postgres, sftp
+    config:
+        target_path: output/mockdata
     data_format: csv
     compress: false
 
+# 'spark_config' customizes spark configuration
+spark_config:
+    spark.executor.instances: 2
+    spark.driver.memory: 13G
 ```
