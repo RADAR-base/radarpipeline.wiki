@@ -7,15 +7,51 @@ We have also created a custom data reading function which can be used outside th
 
 After installing `radarpipeline` as a python library, it can be used to import `SparkCSVDataReader` which is a custom data reader module. This would help users to read radar data much more quickly and efficient. Here's an example of how it would work.
 
+## Module documentation
+
+Inputs for initializing the class `SparkCSVDataReader` arr `config: Dict`, `required_data: List[str]`, `df_type: str = "pandas"` and `spark_config: Dict = {}`.
+
+**config**: config requires location of the data in the same format as [`input` in config.yaml](https://github.com/RADAR-base/radarpipeline/wiki/Configuration#input_data)
+
+**required_data**: List of variables that should be read
+
+**df_type**: Type of the data frame. Same as stated in [configuration](https://github.com/RADAR-base/radarpipeline/wiki/Configuration#configurations) 
+
+**spark_config**: Dict containing all the spark configuration. Same variables as stated in the [spark_config section in Configuration](https://github.com/RADAR-base/radarpipeline/wiki/Configuration#spark_config)
+
+
+
+
+## Example
+
+
 ```python
 from radarpipeline import radarpipeline
 from radarpipeline.io import SparkCSVDataReader
 
 data_reader = SparkCSVDataReader({"config": {"source_path": "../mockdata/mockdata"}}, ["android_phone_battery_level"])
 data = data_reader.read_data()
+
+# In this case source path is the mock data location and the required data is android_phone_battery_level
+```
+Logs:
+```bash
+2023-07-18 10:32:50,446 [INFO]: Reading data for user: 2a02e53a-951e-4fd0-b47f-195a87096bd0
+2023-07-18 10:32:50,449 [INFO]: Reading data for variable: android_phone_battery_level
+2023-07-18 10:32:50,452 [INFO]: Schema found
+2023-07-18 10:32:55,040 [INFO]: Reading data for user: 07a69f47-1923-4cfc-b89b-0eefad483f43
+2023-07-18 10:32:55,041 [INFO]: Reading data for variable: android_phone_battery_level
+2023-07-18 10:32:55,045 [INFO]: Schema found
+2023-07-18 10:32:58,568 [INFO]: Reading data for user: 5c0e2ec7-6f85-4041-9669-7145075d1754
+2023-07-18 10:32:58,570 [INFO]: Reading data for variable: android_phone_battery_level
+2023-07-18 10:32:58,571 [INFO]: Schema found
+2023-07-18 10:32:59,113 [INFO]: Reading data for user: 072ddb22-82ef-4b81-8460-41ab096b54bb
+2023-07-18 10:32:59,114 [INFO]: Reading data for variable: android_phone_battery_level
+2023-07-18 10:32:59,116 [INFO]: Schema found
 ```
 
 ```python
+# Would return all the data keys i.e user ids
 print(data.get_data_keys())
 ```
 Output: 
@@ -27,7 +63,19 @@ Output:
 ```
 
 ```python
-print(data.get_data(variables='android_phone_battery_level'))
+# Returns all the combined data for the given variables
+print(data.get_data())
+```
+Output: 
+```bash
+{'2a02e53a-951e-4fd0-b47f-195a87096bd0': <radarpipeline.datalib.radar_user_data.RadarUserData at 0x7f89e706a6a0>,
+ '07a69f47-1923-4cfc-b89b-0eefad483f43': <radarpipeline.datalib.radar_user_data.RadarUserData at 0x7f89e71c5760>,
+ '5c0e2ec7-6f85-4041-9669-7145075d1754': <radarpipeline.datalib.radar_user_data.RadarUserData at 0x7f89e7200d90>,
+ '072ddb22-82ef-4b81-8460-41ab096b54bb': <radarpipeline.datalib.radar_user_data.RadarUserData at 0x7f89e71cdaf0>}
+```
+```python
+# Returns all the combined data for given variables
+data.get_variable_data(variables='android_phone_battery_level')
 ```
 Output: 
 ```bash
