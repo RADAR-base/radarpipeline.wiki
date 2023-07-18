@@ -1,10 +1,10 @@
 # Setting up a new pipeline
 
-The [mock feature pipeline](https://github.com/RADAR-base-Analytics/mockfeatures) is the test pipeline that we have created to provide user an intro to how to run radar pipeline. It is highly recommended that you run it first.
+The [mock feature pipeline](https://github.com/RADAR-base-Analytics/mockfeatures) is the test pipeline that we have created to provide users with an intro to how to run radar pipeline. It is highly recommended that you run it first.
 
 This is a guide to how to create and configure a new pipeline. We'll use the [mock feature pipeline](https://github.com/RADAR-base-Analytics/mockfeatures) as an example.
 
-### Step 1. Create a new github repository
+### Step 1. Create a new GitHub repository
 
 Create a new repository on GitHub. The naming convention for the new repository is to not use any special characters like hyphens or underscores. For example, the Mock Feature pipeline is called `mockfeatures`. It is advised to use the same naming convention.
 
@@ -19,9 +19,9 @@ An illustrative example is provided in the [Mock feature pipeline](https://githu
 1. Create `__init__.py` and another directory in the repo with the same name as the repository.
 
 2. This is the directory where all the pipeline code should be located. It is not a requirement but it can make it much easier for users to locate all the code. In the directory create `features.py`.
-__Note__ :- You can create a python file with any other name or any number of python files.
+__Note__ :- You can create a Python file with any other name or any number of python files.
 
-3. In the python file, create feature groups using the class FeatureGroup. As mentioned earlier, each feature group contains a collection of features.
+3. In the Python file, create feature groups using the class FeatureGroup. As mentioned earlier, each feature group contains a collection of features.
     The mock feature group looks like this:
 
     ```python
@@ -155,7 +155,7 @@ project:
     version: mock_version
 
 input:
-    data_type: mock # couldbe mock, local, sftp, s3
+    data_type: mock # could be mock, local, sftp, s3
     config:
         # In case of sftp, use the following format
         # sftp_host:
