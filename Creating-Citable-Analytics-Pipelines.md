@@ -11,7 +11,7 @@ Example CITATION.cff file:
 
 ```cff
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite it using listed below."
 authors:
 - family-names: "Sankesara"
   given-names: "Heet"
@@ -19,6 +19,9 @@ authors:
 - family-names: "Patel"
   given-names: "Pushkar"
   orcid: "https://orcid.org/0000-0003-3410-8856"
+- family-names: "Folarin"
+  given-names: "Amos"
+  orcid: "https://orcid.org/0000-0002-0333-1927"
 title: "Mock Features"
 version: 1.0.0
 doi: 10.5281/zenodo.7248672
