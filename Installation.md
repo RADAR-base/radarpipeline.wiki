@@ -22,18 +22,12 @@
     $ git checkout dev
     ```
 
--   Create a [virtual environment](https://virtualenv.pypa.io/en/latest/installation.html) and activate it. The instructions here use `virtualenv` but feel free to use any python virtual environment manager of your choice (e.g. https://docs.python.org/3/library/venv.html).
+-   Create a [virtual environment] and activate it. Since Python 3.3+ comes with a built-in module called `venv` that provides similar functionality to virtualenv. This is the most straightforward and often preferred way to create virtual environments without needing to install any extra packages first (e.g. https://docs.python.org/3/library/venv.html).
 
-    -   Install the virtualenv package:
-
-        ```bash
-        $ python -m pip install --user virtualenv
-        ```
-
-    -   Create a python virtual environment:
+    -   Create a Python virtual environment
 
         ```bash
-        $ python -m virtualenv env
+        $ python -m venv env
         ```
 
     -   Activate the virtual environment:
@@ -48,6 +42,8 @@
 
         ```bash
         $ source ./env/bin/activate
+        or 
+        $ . ./env/bin/activate
         ```
 
 -   Install the dependencies:
